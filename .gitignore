@@ -5,3 +5,11 @@ inputs/
 .Rhistory
 .RData
 .Rproj.user/
+
+# Editor settings
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# OS junk
+.DS_Store
