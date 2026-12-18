@@ -1,0 +1,7 @@
+# Puzzle inputs
+inputs/
+
+# R session & RStudio files
+.Rhistory
+.RData
+.Rproj.user/
